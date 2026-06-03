@@ -181,10 +181,3 @@ resources/
 
 Nama: Naufal Setyabagas Alifian
 NIM: 60324033
-
-
-<img width="1913" height="1150" alt="image" src="https://github.com/user-attachments/assets/84cd9bf4-4b2c-443b-998c-bb0ede3789c5" />
-<img width="1918" height="1192" alt="image" src="https://github.com/user-attachments/assets/753d52f6-091f-4aee-adc3-a715c19b3fed" />
-<img width="1918" height="1198" alt="image" src="https://github.com/user-attachments/assets/696a3a1f-4d4e-4ee3-82b8-e71b3fb26bb0" />
-<img width="1918" height="1193" alt="image" src="https://github.com/user-attachments/assets/5caea52e-9ada-4db4-951d-1c22925ffe3b" />
-<img width="1918" height="1198" alt="image" src="https://github.com/user-attachments/assets/b0a023e8-74f8-4638-8fb1-92c422d13593" />
